@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Michael Attia, PhD, PE — Portfolio & CV</title>
+  <style>
+    body{font-family: Arial, Helvetica, sans-serif;line-height:1.5;color:#111;margin:0;padding:0;background:#fbfdff}
+    .container{max-width:900px;margin:28px auto;padding:24px}
+    header{display:flex;gap:16px;align-items:center}
+    .avatar{width:120px;height:120px;border-radius:8px;background:#e9e9e9;display:flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0}
+    .avatar img{width:100%;height:100%;object-fit:cover}
+    h1{font-size:24px;margin:0;color:#0b4286}
+    .sub{color:#333;margin-top:6px}
+    a{color:#0b63b7}
+    section{margin-top:18px}
+    h2{font-size:16px;border-bottom:1px solid #e6e6e6;padding-bottom:6px;color:#0b4286}
+    ul{margin:6px 0 0 18px}
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+    .card{border:1px solid #e6e6e6;padding:12px;border-radius:6px;background:#fff}
+    .small{font-size:13px;color:#444}
+    footer{margin-top:22px;font-size:13px;color:#444}
+    .meta a{display:inline-block;margin-right:12px}
+    a:focus{outline:3px solid #ffbf47}
+    .download-links a{display:inline-block;margin-right:12px;padding:6px 10px;border-radius:4px;background:#0b63b7;color:white;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar" id="avatar">
+        <img src="https://media.licdn.com/dms/image/v2/D5603AQG8pbMVYAV62Q/profile-displayphoto-shrink_200_200/B56ZW6ysOoGsAY-/0/1742595606743?e=1762387200&v=beta&t=djQjvVUYkQSdUerI6XoExrAc6s27SzzMLae9rAGiivM" alt="Profile photo of Michael Attia">
+      </div>
+      <div>
+        <h1>Michael Attia, PhD, PE</h1>
+        <div class="sub">Water Resources Engineer • Hydrogeologist • Data Scientist • Groundwater Modeler</div>
+        <div class="meta small" style="margin-top:8px">
+          <a href="tel:+12253675749">+1 (225) 367-5749</a>
+          <span> • </span>
+          <a href="mailto:eng.michael_george@yahoo.com">eng.michael_george@yahoo.com</a>
+          <span> • </span>
+          <a href="https://www.linkedin.com/in/michaelgattia" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Professional Summary</h2>
+      <p class="small">Highly skilled Water Resources Engineer with over 8 years of academic, research, and consulting experience in hydrogeology, groundwater modeling, and environmental data analysis. Ph.D. in Civil and Environmental Engineering (Minor: Computer Science) from Louisiana State University. Expertise in groundwater flow modeling, machine learning, GIS, remote sensing, and AEM geophysics. Experience in public sector research, university teaching, and engineering consulting across the U.S. and internationally.</p>
+    </section>
+
+    <section class="two-col">
+      <div>
+        <h2>Experience</h2>
+        <div class="card small">
+          <strong>WSP USA — Hydrogeologist</strong><br>
+          June 2025 – Present • Tampa, FL
+          <ul>
+            <li>Groundwater modeling, water use permitting support, aquifer assessments, and technical reporting.</li>
+            <li>Developed groundwater flow, solute transport, and density-dependent models.</li>
+            <li>Project management, mentoring, and regulatory coordination.</li>
+          </ul>
+        </div>
+
+        <div class="card small" style="margin-top:10px">
+          <strong>Faculty of Engineering, Alexandria University — Assistant Lecturer / Research Assistant</strong><br>
+          Sep 2018 – Present • Alexandria, Egypt
+          <ul>
+            <li>Taught hydraulics and irrigation courses; supervised graduate projects and organized workshops.</li>
+          </ul>
+        </div>
+
+        <div class="card small" style="margin-top:10px">
+          <strong>Louisiana State University — Graduate Research Assistant</strong><br>
+          Aug 2021 – Jun 2025 • Baton Rouge, LA
+          <ul>
+            <li>Research on MRVA aquifer using AEM, borehole data fusion, and deep learning.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div>
+        <h2>Education & Licenses</h2>
+        <div class="card small">
+          <strong>Ph.D., Civil & Environmental Engineering</strong><br>
+          Louisiana State University (2025)
+          <br><br>
+          <strong>M.Sc., Water Resources Engineering</strong><br>
+          Alexandria University (Expected 2026)
+          <br><br>
+          <strong>B.Sc., Civil Engineering (Hydraulics)</strong><br>
+          Alexandria University (2018)
+          <br><br>
+          <strong>Professional Engineer (PE)</strong> — U.S. License
+        </div>
+
+        <h2 style="margin-top:12px">Skills</h2>
+        <div class="card small">
+          MODFLOW, FEFLOW, ArcGIS, QGIS, MATLAB, Python, R, Surfer, GMS, AutoCAD, SQL, Paraview, Excel VBA
+          <br><br>
+          Groundwater flow modeling, solute transport, data fusion, deep learning, geostatistics, remote sensing
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Portfolio — Selected Projects</h2>
+      <p class="small">Representative research and project summaries. Visit the Google Scholar / ORCID links for full details.</p>
+
+      <div class="portfolio-grid" id="portfolio">
+        <div class="card">
+          <img src="images/groundwater1.jpg" alt="Groundwater diagram" style="width:100%;height:120px;object-fit:cover;border-radius:4px;margin-bottom:8px">
+          <strong>MRVA Aquifer Characterization (AEM + Borehole Data Fusion)</strong>
+          <p class="small">Developed data-fusion workflows combining airborne electromagnetic resistivity and borehole logs with machine learning to improve aquifer mapping and saltwater intrusion detection.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/groundwater2.png" alt="Hydrologic model" style="width:100%;height:120px;object-fit:cover;border-radius:4px;margin-bottom:8px">
+          <strong>Integrated AEM for Saltwater Mapping — Northeast Louisiana</strong>
+          <p class="small">Applied airborne geophysics to map saltwater intrusion zones and support sustainable groundwater management in the MRVA.</p>
+        </div>
+
+        <div class="card">
+          <img src="images/groundwater3.png" alt="Conceptual model" style="width:100%;height:120px;object-fit:cover;border-radius:4px;margin-bottom:8px">
+          <strong>Multi-Threshold Resistivity-Lithology Transformation</strong>
+          <p class="small">Research using resistivity thresholds and lithology transforms to enhance subsurface interpretation for water resource planning.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Publications & Academic Profiles</h2>
+      <div class="card small">
+        <strong>ORCID:</strong> <a href="https://orcid.org/0000-0001-6091-1701" target="_blank">0000-0001-6091-1701</a><br>
+        <strong>Google Scholar:</strong> <a href="https://scholar.google.com.eg/citations?user=_q8qlEwAAAAJ&hl=en" target="_blank">View publications & citations</a>
+        <p class="small" style="margin-top:8px">Selected papers and datasets are linked on the Google Scholar profile page.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Downloads</h2>
+      <p class="small">Click to download resume files:</p>
+      <div class="download-links">
+        <a href="Michael_Attia_ATS_Resume.docx" download>Download Word (.docx)</a>
+        <a href="Michael_Attia_Professional_Resume.pdf" download>Download Professional PDF</a>
+        <a href="Michael_Attia_ATS_Resume.pdf" download>Download ATS PDF</a>
+      </div>
+    </section>
+
+    <footer>
+      <div class="small">This site is generated for Michael Attia. Host on GitHub Pages at <strong>https://dllalld76-netizen.github.io/online-cv</strong></div>
+    </footer>
+
+  </div>
+</body>
+</html>
